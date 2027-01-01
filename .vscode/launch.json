@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name": "1 Make splits", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/scripts/make_splits.py", "args": ["--data", "data/chest_xray"], "env": {"PYTHONPATH": "${workspaceFolder}/src"}},
+    {"name": "2 Train ResNet50 frozen", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/scripts/train_all.py", "args": ["--only", "resnet50_frozen"], "env": {"PYTHONPATH": "${workspaceFolder}/src"}},
+    {"name": "3 Test evaluation", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/scripts/evaluate_test.py", "env": {"PYTHONPATH": "${workspaceFolder}/src"}},
+    {"name": "4 Explain (Grad-CAM/LIME/masking)", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/scripts/explain.py", "env": {"PYTHONPATH": "${workspaceFolder}/src"}}
+  ]
+}

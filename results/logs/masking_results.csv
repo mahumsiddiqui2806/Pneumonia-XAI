@@ -1,0 +1,4 @@
+variant,auc,acc,recall,specificity,fn,fp,mean_p_normal,mean_p_pneumonia
+original,0.9676,0.8766,0.9949,0.6795,2,75,0.3334,0.9891
+frame masked (lungs kept),0.9099,0.6667,1.0,0.1111,0,208,0.8796,0.9991
+center masked (frame kept),0.9039,0.625,1.0,0.0,0,234,0.9917,0.9997

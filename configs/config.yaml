@@ -1,0 +1,9 @@
+seed: 42
+img_size: 224
+batch_size: 32
+max_epochs: 30
+early_stopping_patience: 5
+lr_frozen: 1.0e-3
+lr_finetune: 1.0e-5
+dropout: 0.4
+split: {n_folds: 7, border_frac: 0.15}

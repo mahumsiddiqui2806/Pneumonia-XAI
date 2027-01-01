@@ -1,0 +1,9 @@
+tensorflow>=2.15
+numpy
+pandas
+scikit-learn
+scikit-image
+matplotlib
+tqdm
+lime
+Pillow

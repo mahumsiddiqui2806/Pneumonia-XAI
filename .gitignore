@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+models/
+*.keras
+*.h5
+*.zip
+splits/
+.ipynb_checkpoints/
